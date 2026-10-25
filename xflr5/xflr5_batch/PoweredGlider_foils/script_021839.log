@@ -1,0 +1,547 @@
+
+
+26.10.2026  02:18:39
+Reading foil files
+   added foil: SD7037
+   added foil: E387
+   added foil: S3021
+   added foil: E205
+   added foil: CLARK Y
+   added foil: NACA 2412
+   added foil: MH32
+   added foil: AG35
+   added foil: NACA 0009
+
+   added analysis for foil SD7037 and T1_Re0.020_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.030_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.040_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.050_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.060_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.070_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.080_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.090_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.100_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.110_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.120_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.130_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.140_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.150_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.160_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.170_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.180_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.190_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.200_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.210_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.220_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.230_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.240_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.250_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.260_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.270_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.280_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.290_M0.00_N9.0
+   added analysis for foil SD7037 and T1_Re0.300_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.020_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.030_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.040_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.050_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.060_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.070_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.080_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.090_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.100_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.110_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.120_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.130_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.140_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.150_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.160_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.170_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.180_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.190_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.200_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.210_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.220_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.230_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.240_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.250_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.260_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.270_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.280_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.290_M0.00_N9.0
+   added analysis for foil E387 and T1_Re0.300_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.020_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.030_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.040_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.050_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.060_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.070_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.080_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.090_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.100_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.110_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.120_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.130_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.140_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.150_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.160_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.170_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.180_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.190_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.200_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.210_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.220_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.230_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.240_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.250_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.260_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.270_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.280_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.290_M0.00_N9.0
+   added analysis for foil S3021 and T1_Re0.300_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.020_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.030_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.040_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.050_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.060_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.070_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.080_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.090_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.100_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.110_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.120_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.130_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.140_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.150_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.160_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.170_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.180_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.190_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.200_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.210_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.220_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.230_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.240_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.250_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.260_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.270_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.280_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.290_M0.00_N9.0
+   added analysis for foil E205 and T1_Re0.300_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.020_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.030_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.040_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.050_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.060_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.070_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.080_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.090_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.100_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.110_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.120_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.130_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.140_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.150_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.160_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.170_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.180_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.190_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.200_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.210_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.220_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.230_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.240_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.250_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.260_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.270_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.280_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.290_M0.00_N9.0
+   added analysis for foil CLARK Y and T1_Re0.300_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.020_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.030_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.040_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.050_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.060_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.070_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.080_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.090_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.100_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.110_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.120_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.130_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.140_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.150_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.160_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.170_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.180_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.190_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.200_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.210_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.220_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.230_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.240_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.250_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.260_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.270_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.280_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.290_M0.00_N9.0
+   added analysis for foil NACA 2412 and T1_Re0.300_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.020_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.030_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.040_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.050_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.060_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.070_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.080_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.090_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.100_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.110_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.120_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.130_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.140_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.150_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.160_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.170_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.180_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.190_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.200_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.210_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.220_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.230_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.240_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.250_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.260_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.270_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.280_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.290_M0.00_N9.0
+   added analysis for foil MH32 and T1_Re0.300_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.020_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.030_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.040_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.050_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.060_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.070_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.080_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.090_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.100_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.110_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.120_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.130_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.140_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.150_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.160_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.170_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.180_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.190_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.200_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.210_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.220_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.230_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.240_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.250_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.260_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.270_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.280_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.290_M0.00_N9.0
+   added analysis for foil AG35 and T1_Re0.300_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.020_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.030_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.040_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.050_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.060_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.070_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.080_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.090_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.100_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.110_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.120_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.130_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.140_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.150_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.160_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.170_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.180_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.190_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.200_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.210_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.220_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.230_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.240_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.250_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.260_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.270_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.280_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.290_M0.00_N9.0
+   added analysis for foil NACA 0009 and T1_Re0.300_M0.00_N9.0
+
+
+_____Starting foil analyses_____
+
+Running with 6 thread(s)
+
+Found 261 (foil, polar) pairs to analyze.
+
+Starting SD7037 / T1_Re0.020_M0.00_N9.0
+Starting SD7037 / T1_Re0.030_M0.00_N9.0
+Starting SD7037 / T1_Re0.040_M0.00_N9.0
+Starting SD7037 / T1_Re0.050_M0.00_N9.0
+Starting SD7037 / T1_Re0.060_M0.00_N9.0
+Starting SD7037 / T1_Re0.070_M0.00_N9.0
+Starting SD7037 / T1_Re0.080_M0.00_N9.0
+Starting SD7037 / T1_Re0.090_M0.00_N9.0
+Starting SD7037 / T1_Re0.100_M0.00_N9.0
+Starting SD7037 / T1_Re0.110_M0.00_N9.0
+Starting SD7037 / T1_Re0.120_M0.00_N9.0
+Starting SD7037 / T1_Re0.130_M0.00_N9.0
+Starting SD7037 / T1_Re0.140_M0.00_N9.0
+Starting SD7037 / T1_Re0.150_M0.00_N9.0
+Starting SD7037 / T1_Re0.160_M0.00_N9.0
+Starting SD7037 / T1_Re0.170_M0.00_N9.0
+Starting SD7037 / T1_Re0.180_M0.00_N9.0
+Starting SD7037 / T1_Re0.190_M0.00_N9.0
+Starting SD7037 / T1_Re0.200_M0.00_N9.0
+Starting SD7037 / T1_Re0.210_M0.00_N9.0
+Starting SD7037 / T1_Re0.220_M0.00_N9.0
+Starting SD7037 / T1_Re0.230_M0.00_N9.0
+Starting SD7037 / T1_Re0.240_M0.00_N9.0
+Starting SD7037 / T1_Re0.250_M0.00_N9.0
+Starting SD7037 / T1_Re0.260_M0.00_N9.0
+Starting SD7037 / T1_Re0.270_M0.00_N9.0
+Starting SD7037 / T1_Re0.280_M0.00_N9.0
+Starting SD7037 / T1_Re0.290_M0.00_N9.0
+Starting SD7037 / T1_Re0.300_M0.00_N9.0
+Starting E387 / T1_Re0.020_M0.00_N9.0
+Starting E387 / T1_Re0.030_M0.00_N9.0
+Starting E387 / T1_Re0.040_M0.00_N9.0
+Starting E387 / T1_Re0.050_M0.00_N9.0
+Starting E387 / T1_Re0.060_M0.00_N9.0
+Starting E387 / T1_Re0.070_M0.00_N9.0
+Starting E387 / T1_Re0.080_M0.00_N9.0
+Starting E387 / T1_Re0.090_M0.00_N9.0
+Starting E387 / T1_Re0.100_M0.00_N9.0
+Starting E387 / T1_Re0.110_M0.00_N9.0
+Starting E387 / T1_Re0.120_M0.00_N9.0
+Starting E387 / T1_Re0.130_M0.00_N9.0
+Starting E387 / T1_Re0.140_M0.00_N9.0
+Starting E387 / T1_Re0.150_M0.00_N9.0
+Starting E387 / T1_Re0.160_M0.00_N9.0
+Starting E387 / T1_Re0.170_M0.00_N9.0
+Starting E387 / T1_Re0.180_M0.00_N9.0
+Starting E387 / T1_Re0.190_M0.00_N9.0
+Starting E387 / T1_Re0.200_M0.00_N9.0
+Starting E387 / T1_Re0.210_M0.00_N9.0
+Starting E387 / T1_Re0.220_M0.00_N9.0
+Starting E387 / T1_Re0.230_M0.00_N9.0
+Starting E387 / T1_Re0.240_M0.00_N9.0
+Starting E387 / T1_Re0.250_M0.00_N9.0
+Starting E387 / T1_Re0.260_M0.00_N9.0
+Starting E387 / T1_Re0.270_M0.00_N9.0
+Starting E387 / T1_Re0.280_M0.00_N9.0
+Starting E387 / T1_Re0.290_M0.00_N9.0
+Starting E387 / T1_Re0.300_M0.00_N9.0
+Starting S3021 / T1_Re0.020_M0.00_N9.0
+Starting S3021 / T1_Re0.030_M0.00_N9.0
+Starting S3021 / T1_Re0.040_M0.00_N9.0
+Starting S3021 / T1_Re0.050_M0.00_N9.0
+Starting S3021 / T1_Re0.060_M0.00_N9.0
+Starting S3021 / T1_Re0.070_M0.00_N9.0
+Starting S3021 / T1_Re0.080_M0.00_N9.0
+Starting S3021 / T1_Re0.090_M0.00_N9.0
+Starting S3021 / T1_Re0.100_M0.00_N9.0
+Starting S3021 / T1_Re0.110_M0.00_N9.0
+Starting S3021 / T1_Re0.120_M0.00_N9.0
+Starting S3021 / T1_Re0.130_M0.00_N9.0
+Starting S3021 / T1_Re0.140_M0.00_N9.0
+Starting S3021 / T1_Re0.150_M0.00_N9.0
+Starting S3021 / T1_Re0.160_M0.00_N9.0
+Starting S3021 / T1_Re0.170_M0.00_N9.0
+Starting S3021 / T1_Re0.180_M0.00_N9.0
+Starting S3021 / T1_Re0.190_M0.00_N9.0
+Starting S3021 / T1_Re0.200_M0.00_N9.0
+Starting S3021 / T1_Re0.210_M0.00_N9.0
+Starting S3021 / T1_Re0.220_M0.00_N9.0
+Starting S3021 / T1_Re0.230_M0.00_N9.0
+Starting S3021 / T1_Re0.240_M0.00_N9.0
+Starting S3021 / T1_Re0.250_M0.00_N9.0
+Starting S3021 / T1_Re0.260_M0.00_N9.0
+Starting S3021 / T1_Re0.270_M0.00_N9.0
+Starting S3021 / T1_Re0.280_M0.00_N9.0
+Starting S3021 / T1_Re0.290_M0.00_N9.0
+Starting S3021 / T1_Re0.300_M0.00_N9.0
+Starting E205 / T1_Re0.020_M0.00_N9.0
+Starting E205 / T1_Re0.030_M0.00_N9.0
+Starting E205 / T1_Re0.040_M0.00_N9.0
+Starting E205 / T1_Re0.050_M0.00_N9.0
+Starting E205 / T1_Re0.060_M0.00_N9.0
+Starting E205 / T1_Re0.070_M0.00_N9.0
+Starting E205 / T1_Re0.080_M0.00_N9.0
+Starting E205 / T1_Re0.090_M0.00_N9.0
+Starting E205 / T1_Re0.100_M0.00_N9.0
+Starting E205 / T1_Re0.110_M0.00_N9.0
+Starting E205 / T1_Re0.120_M0.00_N9.0
+Starting E205 / T1_Re0.130_M0.00_N9.0
+Starting E205 / T1_Re0.140_M0.00_N9.0
+Starting E205 / T1_Re0.150_M0.00_N9.0
+Starting E205 / T1_Re0.160_M0.00_N9.0
+Starting E205 / T1_Re0.170_M0.00_N9.0
+Starting E205 / T1_Re0.180_M0.00_N9.0
+Starting E205 / T1_Re0.190_M0.00_N9.0
+Starting E205 / T1_Re0.200_M0.00_N9.0
+Starting E205 / T1_Re0.210_M0.00_N9.0
+Starting E205 / T1_Re0.220_M0.00_N9.0
+Starting E205 / T1_Re0.230_M0.00_N9.0
+Starting E205 / T1_Re0.240_M0.00_N9.0
+Starting E205 / T1_Re0.250_M0.00_N9.0
+Starting E205 / T1_Re0.260_M0.00_N9.0
+Starting E205 / T1_Re0.270_M0.00_N9.0
+Starting E205 / T1_Re0.280_M0.00_N9.0
+Starting E205 / T1_Re0.290_M0.00_N9.0
+Starting E205 / T1_Re0.300_M0.00_N9.0
+Starting CLARK Y / T1_Re0.020_M0.00_N9.0
+Starting CLARK Y / T1_Re0.030_M0.00_N9.0
+Starting CLARK Y / T1_Re0.040_M0.00_N9.0
+Starting CLARK Y / T1_Re0.050_M0.00_N9.0
+Starting CLARK Y / T1_Re0.060_M0.00_N9.0
+Starting CLARK Y / T1_Re0.070_M0.00_N9.0
+Starting CLARK Y / T1_Re0.080_M0.00_N9.0
+Starting CLARK Y / T1_Re0.090_M0.00_N9.0
+Starting CLARK Y / T1_Re0.100_M0.00_N9.0
+Starting CLARK Y / T1_Re0.110_M0.00_N9.0
+Starting CLARK Y / T1_Re0.120_M0.00_N9.0
+Starting CLARK Y / T1_Re0.130_M0.00_N9.0
+Starting CLARK Y / T1_Re0.140_M0.00_N9.0
+Starting CLARK Y / T1_Re0.150_M0.00_N9.0
+Starting CLARK Y / T1_Re0.160_M0.00_N9.0
+Starting CLARK Y / T1_Re0.170_M0.00_N9.0
+Starting CLARK Y / T1_Re0.180_M0.00_N9.0
+Starting CLARK Y / T1_Re0.190_M0.00_N9.0
+Starting CLARK Y / T1_Re0.200_M0.00_N9.0
+Starting CLARK Y / T1_Re0.210_M0.00_N9.0
+Starting CLARK Y / T1_Re0.220_M0.00_N9.0
+Starting CLARK Y / T1_Re0.230_M0.00_N9.0
+Starting CLARK Y / T1_Re0.240_M0.00_N9.0
+Starting CLARK Y / T1_Re0.250_M0.00_N9.0
+Starting CLARK Y / T1_Re0.260_M0.00_N9.0
+Starting CLARK Y / T1_Re0.270_M0.00_N9.0
+Starting CLARK Y / T1_Re0.280_M0.00_N9.0
+Starting CLARK Y / T1_Re0.290_M0.00_N9.0
+Starting CLARK Y / T1_Re0.300_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.020_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.030_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.040_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.050_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.060_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.070_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.080_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.090_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.100_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.110_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.120_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.130_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.140_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.150_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.160_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.170_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.180_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.190_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.200_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.210_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.220_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.230_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.240_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.250_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.260_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.270_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.280_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.290_M0.00_N9.0
+Starting NACA 2412 / T1_Re0.300_M0.00_N9.0
+Starting MH32 / T1_Re0.020_M0.00_N9.0
+Starting MH32 / T1_Re0.030_M0.00_N9.0
+Starting MH32 / T1_Re0.040_M0.00_N9.0
+Starting MH32 / T1_Re0.050_M0.00_N9.0
+Starting MH32 / T1_Re0.060_M0.00_N9.0
+Starting MH32 / T1_Re0.070_M0.00_N9.0
+Starting MH32 / T1_Re0.080_M0.00_N9.0
+Starting MH32 / T1_Re0.090_M0.00_N9.0
+Starting MH32 / T1_Re0.100_M0.00_N9.0
+Starting MH32 / T1_Re0.110_M0.00_N9.0
+Starting MH32 / T1_Re0.120_M0.00_N9.0
+Starting MH32 / T1_Re0.130_M0.00_N9.0
+Starting MH32 / T1_Re0.140_M0.00_N9.0
+Starting MH32 / T1_Re0.150_M0.00_N9.0
+Starting MH32 / T1_Re0.160_M0.00_N9.0
+Starting MH32 / T1_Re0.170_M0.00_N9.0
+Starting MH32 / T1_Re0.180_M0.00_N9.0
+Starting MH32 / T1_Re0.190_M0.00_N9.0
+Starting MH32 / T1_Re0.200_M0.00_N9.0
+Starting MH32 / T1_Re0.210_M0.00_N9.0
+Starting MH32 / T1_Re0.220_M0.00_N9.0
+Starting MH32 / T1_Re0.230_M0.00_N9.0
+Starting MH32 / T1_Re0.240_M0.00_N9.0
+Starting MH32 / T1_Re0.250_M0.00_N9.0
+Starting MH32 / T1_Re0.260_M0.00_N9.0
+Starting MH32 / T1_Re0.270_M0.00_N9.0
+Starting MH32 / T1_Re0.280_M0.00_N9.0
+Starting MH32 / T1_Re0.290_M0.00_N9.0
+Starting MH32 / T1_Re0.300_M0.00_N9.0
+Starting AG35 / T1_Re0.020_M0.00_N9.0
+Starting AG35 / T1_Re0.030_M0.00_N9.0
+Starting AG35 / T1_Re0.040_M0.00_N9.0
+Starting AG35 / T1_Re0.050_M0.00_N9.0
+Starting AG35 / T1_Re0.060_M0.00_N9.0
+Starting AG35 / T1_Re0.070_M0.00_N9.0
+Starting AG35 / T1_Re0.080_M0.00_N9.0
+Starting AG35 / T1_Re0.090_M0.00_N9.0
+Starting AG35 / T1_Re0.100_M0.00_N9.0
+Starting AG35 / T1_Re0.110_M0.00_N9.0
+Starting AG35 / T1_Re0.120_M0.00_N9.0
+Starting AG35 / T1_Re0.130_M0.00_N9.0
+Starting AG35 / T1_Re0.140_M0.00_N9.0
+Starting AG35 / T1_Re0.150_M0.00_N9.0
+Starting AG35 / T1_Re0.160_M0.00_N9.0
+Starting AG35 / T1_Re0.170_M0.00_N9.0
+Starting AG35 / T1_Re0.180_M0.00_N9.0
+Starting AG35 / T1_Re0.190_M0.00_N9.0
+Starting AG35 / T1_Re0.200_M0.00_N9.0
+Starting AG35 / T1_Re0.210_M0.00_N9.0
+Starting AG35 / T1_Re0.220_M0.00_N9.0
+Starting AG35 / T1_Re0.230_M0.00_N9.0
+Starting AG35 / T1_Re0.240_M0.00_N9.0
+Starting AG35 / T1_Re0.250_M0.00_N9.0
+Starting AG35 / T1_Re0.260_M0.00_N9.0
+Starting AG35 / T1_Re0.270_M0.00_N9.0
+Starting AG35 / T1_Re0.280_M0.00_N9.0
+Starting AG35 / T1_Re0.290_M0.00_N9.0
+Starting AG35 / T1_Re0.300_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.020_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.030_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.040_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.050_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.060_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.070_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.080_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.090_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.100_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.110_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.120_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.130_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.140_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.150_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.160_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.170_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.180_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.190_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.200_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.210_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.220_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.230_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.240_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.250_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.260_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.270_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.280_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.290_M0.00_N9.0
+Starting NACA 0009 / T1_Re0.300_M0.00_N9.0
+
+_____Foil analysis completed_____
+Finished script successfully

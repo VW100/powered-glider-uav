@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE flow5>
+<xflscript version="1.0">
+    <Metadata>
+        <make_project_file>true</make_project_file>
+        <project_file_name>PoweredGlider_foils</project_file_name>
+        <polar_text_output_format>CSV</polar_text_output_format>
+        <Directories>
+            <output_dir>E:/Jitu-OneDrive/OneDrive/Desktop/IIIT/Sem 7/Intro_to_UAV_Design/UAV_Project/xflr5/xflr5_batch</output_dir>
+            <foil_files_dir>E:/Jitu-OneDrive/OneDrive/Desktop/IIIT/Sem 7/Intro_to_UAV_Design/UAV_Project/xflr5/airfoils</foil_files_dir>
+            <foil_polars_dir>E:/Jitu-OneDrive/OneDrive/Desktop/IIIT/Sem 7/Intro_to_UAV_Design/UAV_Project/xflr5/xflr5_batch/plr</foil_polars_dir>
+            <xfoil_polars_dir>E:/Jitu-OneDrive/OneDrive/Desktop/IIIT/Sem 7/Intro_to_UAV_Design/UAV_Project/xflr5/xflr5_batch/polars</xfoil_polars_dir>
+        </Directories>
+        <MultiThreading>
+            <Allow_Multithreading>true</Allow_Multithreading>
+            <Thread_Priority>Low</Thread_Priority>
+            <Max_threads>6</Max_threads>
+        </MultiThreading>
+    </Metadata>
+    <Foil_Analysis>
+        <Foil_Files>
+            <Foil_File_Name>SD7037.dat</Foil_File_Name>
+            <Foil_File_Name>E387.dat</Foil_File_Name>
+            <Foil_File_Name>S3021.dat</Foil_File_Name>
+            <Foil_File_Name>E205.dat</Foil_File_Name>
+            <Foil_File_Name>CLARK_Y.dat</Foil_File_Name>
+            <Foil_File_Name>NACA_2412.dat</Foil_File_Name>
+            <Foil_File_Name>MH32.dat</Foil_File_Name>
+            <Foil_File_Name>AG35.dat</Foil_File_Name>
+            <Foil_File_Name>NACA_0009.dat</Foil_File_Name>
+        </Foil_Files>
+        <Analysis_Files>
+            <Process_All_Files>false</Process_All_Files>
+        </Analysis_Files>
+        <Batch_Analysis_Data>
+            <Polar_Type>1</Polar_Type>
+            <Forced_Top_Transition>1.0</Forced_Top_Transition>
+            <Forced_Bottom_Transition>1.0</Forced_Bottom_Transition>
+            <Batch_Range>
+                <Reynolds>20000, 30000, 40000, 50000, 60000, 70000, 80000, 90000, 100000, 110000, 120000, 130000, 140000, 150000, 160000, 170000, 180000, 190000, 200000, 210000, 220000, 230000, 240000, 250000, 260000, 270000, 280000, 290000, 300000</Reynolds>
+                <Mach>0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0</Mach>
+                <NCrit>9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9</NCrit>
+            </Batch_Range>
+        </Batch_Analysis_Data>
+        <OpPoint_Range>
+            <Alpha>-6, 16, 0.5</Alpha>
+            <Spec_Alpha>true</Spec_Alpha>
+            <From_Zero>true</From_Zero>
+        </OpPoint_Range>
+        <Output>
+            <make_polars_bin_file>false</make_polars_bin_file>
+            <make_polars_text_file>true</make_polars_text_file>
+            <make_oppoints>false</make_oppoints>
+        </Output>
+        <Options>
+            <Max_XFoil_Iterations>150</Max_XFoil_Iterations>
+            <Repanel_Foils>true</Repanel_Foils>
+            <Foil_Panels>200</Foil_Panels>
+        </Options>
+    </Foil_Analysis>
+</xflscript>

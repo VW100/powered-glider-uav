@@ -1,0 +1,8 @@
+# Python 3.10 or newer (tested with 3.13)
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+aerosandbox>=4.2       # airfoil geometry + independent VLM used by validate_vlm.py
+neuralfoil>=0.3        # XFOIL-trained section polars (installed with aerosandbox)
+# optional: read ArduPilot .bin logs directly in flight_test/analyze_flight_log.py
+# pymavlink>=2.4

@@ -1,0 +1,21 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# synthetic demo output of flight_test/analyze_flight_log.py --demo
+results/flight_comparison/
+
+# XFLR5 working files
+xflr5/xflr5_batch/plr/
+*.bak
+
+# editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# duplicate of xflr5/PoweredGlider_foils.xfl written by the batch run
+xflr5/xflr5_batch/PoweredGlider_foils/PoweredGlider_foils
