@@ -13,6 +13,8 @@ python run_design.py          # the whole design, about 45 s
 Then open **`results/Design_Report.md`**. The remaining work (XFLR5 plane analyses, build,
 flight tests, write-up) is listed task by task in **`NEXT_STEPS.md`**.
 
+**Status:** the design is finished. The XFLR5 plane analysis, build and flight tests are still to come, so the figures below are predictions.
+
 ## The design
 
 | | |
@@ -64,3 +66,7 @@ docs/                the guides, read in order:
 * HobbyKing Bixler 1.1: [HobbyKing](https://hobbyking.com/es_es/h-king-bixler-1-1-epo-1400mm-glider-kit.html),
   [Paparazzi UAV wiki](https://wiki.paparazziuav.org/wiki/Bixler)
 * HobbyKing Bixler 3: [HobbyKing](https://hobbyking.com/pt_pt/h-king-bixler-3-glider-1550-pnf.html)
+
+## Team
+
+A course project at IIIT Hyderabad by [@VW100](https://github.com/VW100), [@Manas-Inamdar](https://github.com/Manas-Inamdar), [@Kiruba-Selvakumar](https://github.com/Kiruba-Selvakumar), [@Dhimant-1001](https://github.com/Dhimant-1001), [@sidd-zeppelin](https://github.com/sidd-zeppelin) and [@swati-yelamanchili](https://github.com/swati-yelamanchili).
