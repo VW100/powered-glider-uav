@@ -15,6 +15,10 @@ flight tests, write-up) is listed task by task in **`NEXT_STEPS.md`**.
 
 **Status:** the design is finished. The XFLR5 plane analysis, build and flight tests are still to come, so the figures below are predictions.
 
+<p align="center">
+  <img src="results/plots/layout.png" width="620" alt="Top and side views of the glider with the centre of gravity and neutral point marked">
+</p>
+
 ## The design
 
 | | |
@@ -28,6 +32,18 @@ flight tests, write-up) is listed task by task in **`NEXT_STEPS.md`**.
 | Stability | all modes damped except a slow spiral (doubles in about 13 s) |
 
 All 18 measurable requirements in `config.py` pass (report section 2).
+
+Eight airfoils were scored on six weighted criteria: endurance, lift-to-drag ratio, maximum lift, pitching moment, behaviour at low speed and ease of building. The SD7037 came out on top:
+
+<p align="center">
+  <img src="results/plots/airfoil_scores.png" width="720" alt="Weighted scores of eight airfoils, SD7037 highest at 0.759">
+</p>
+
+The whole aircraft, trimmed in level flight, from the vortex-lattice model. Best lift-to-drag is 17.8 at 7.1 m/s, and the pitch curves show the design CG is stable:
+
+<p align="center">
+  <img src="results/plots/level_polar.png" width="720" alt="Drag polar, lift-to-drag against airspeed, lift curve and pitch stability of the glider">
+</p>
 
 ## Layout
 
